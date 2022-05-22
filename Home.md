@@ -13,14 +13,13 @@
 |Function|Description
 |-|-
 |`BonChat.GetEnabled()`|Returns bool if BonChat is enabled
-|`BonChat.GetMsgMaxLen()`|Returns the max message length on the server
-|`BonChat.GetMsgCooldown()`|Returns the message cooldown on the server
 |`BonChat.OpenChat(number mode)`|Equivalent to **chat.Open()**
 |`BonChat.CloseChat()`|Equivalent to **chat.Close()**
 |`BonChat.EnableChat()`|Enables the chatbox panel<br>*(used by `bonchat_enable`)*
 |`BonChat.DisableChat()`|Disables the chatbox panel<br>*(used by `bonchat_enable`)*
 |`BonChat.ReloadChat()`|Reloads the chatbox panel<br>*(used by `bonchat_reload`)*
 |`BonChat.ClearChat()`|Empties the chatbox of any messages<br>*(used by `bonchat_clear`)*
+|`BonChat.InsertText(string text)`|Makes the client paste text into the chatbox entry
 |`BonChat.Say(string text [, number mode] )`|Sends a chat message<br>*(equivalent to `say` or `say_team` but uses the value of `bonchat_msg_max_len`)*
 |`BonChat.OpenURL(string url)`|Tries to open a url<br>*(essentially equivalent to `gui.OpenURL()`)*
 |`BonChat.OpenPage(string url)`|Opens a url in the BonChat browser panel
