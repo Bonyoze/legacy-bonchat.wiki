@@ -2,8 +2,6 @@
 
 |Realm|Name|Description
 |-|-|-
-|SERVER|bonchat_msg_max_len|Message character limit when sent from the chatbox
-|SERVER|bonchat_msg_cooldown|Message send cooldown in seconds
 |CLIENT|bonchat_enable|Enable (1) or disable (0) BonChat
 |CLIENT|bonchat_reload|Reloads the chatbox
 |CLIENT|bonchat_clear|Empties the chatbox of any messages
