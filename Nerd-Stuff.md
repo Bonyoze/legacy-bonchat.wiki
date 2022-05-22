@@ -33,10 +33,10 @@
 |-|-
 |`Message:SetPlayer(Player ply)`|Sets the player that the message is sent by
 |`Message:SetOptions(string...)`|Set options in the message
-|`Message:SetCentered()`|Makes the message appear horizontally centered
-|`Message:SetUnselectable()`|Makes the message unable to be highlighted
-|`Message:SetUntouchable()`|Makes any mouse interactions on the message non-functional
-|`Message:ShowTimestamp()`|Adds a timestamp to the beginning of the message
+|`Message:SetCentered()`|Makes the message appear horizontally centered<br>*(adds the `CENTER_CONTENT` and `CENTER_ATTACH` options)*
+|`Message:SetUnselectable()`|Makes the message unable to be highlighted<br>*(adds the `NO_SELECT_CONTENT` and `NO_SELECT_ATTACH` options)*
+|`Message:SetUntouchable()`|Makes any mouse interactions on the message non-functional<br>*(adds the `NO_TOUCH_CONTENT` and `NO_TOUCH_ATTACH` options)*
+|`Message:ShowTimestamp()`|Adds a timestamp to the beginning of the message<br>*(adds the `SHOW_TIMESTAMP` option)*
 |`Message:RemoveOptions(string...)`|Unsets options in the message
 |`Message:GetArgs()`|Returns a table of arguments in the message
 |`Message:GetOptions()`|Returns a table of options in the message
@@ -51,9 +51,9 @@
 
 |Argument Type Enums|Description
 |-|-
-|TEXT|
-|COLOR|
-|ENTITY|
+|TEXT|(default)
+|COLOR|(default)
+|ENTITY|(default)
 |MARKDOWN|Text but with markdown support
 |PLAYER|Mimics the styling for a player, but the name, color, and steam id can be specified
 
